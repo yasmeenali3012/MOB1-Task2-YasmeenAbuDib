@@ -1,0 +1,25 @@
+<resources>
+
+    <style name="Theme.TipCalculator"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">#FFB1C8</item>
+        <item name="colorOnPrimary">#54142F</item>
+
+        <item name="android:colorBackground">#001F2A</item>
+        <item name="android:textColorPrimary">#C7E8F3</item>
+
+        <item name="colorSurface">#001F2A</item>
+        <item name="colorOnSurface">#C7E8F3</item>
+
+        <item name="colorSecondaryContainer">#55434A</item>
+        <item name="colorOnSecondaryContainer">#EDCDD7</item>
+
+        <item name="colorSurfaceVariant">#55434A</item>
+        <item name="colorOnSurfaceVariant">#EDCDD7</item>
+        <item name="colorSurfaceContainerHighest">#55434A</item>
+        <item name="colorOutline">#A9959D</item>
+
+    </style>
+
+</resources>
