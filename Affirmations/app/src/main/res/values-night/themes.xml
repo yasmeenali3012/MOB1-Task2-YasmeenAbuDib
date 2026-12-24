@@ -1,0 +1,20 @@
+<resources>
+
+    <style name="Theme.Affirmations"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">#E8BDA6</item>
+        <item name="colorOnPrimary">#452A1C</item>
+
+        <item name="android:colorBackground">#211207</item>
+        <item name="android:textColorPrimary">#ECE0D4</item>
+
+        <item name="colorSurface">#211207</item>
+        <item name="colorOnSurface">#ECE0D4</item>
+
+        <item name="colorSecondaryContainer">#514339</item>
+        <item name="colorOnSecondaryContainer">#ECE0D4</item>
+
+    </style>
+
+</resources>
