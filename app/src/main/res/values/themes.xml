@@ -1,0 +1,15 @@
+<resources>
+
+    <style name="Theme.DiceRoller"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">#6552A1</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="android:colorBackground">#FFFBFE</item>
+        <item name="colorSurface">#FFFBFE</item>
+        <item name="colorOnSurface">#1C1B1F</item>
+
+    </style>
+
+</resources>
