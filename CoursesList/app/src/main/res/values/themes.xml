@@ -1,0 +1,20 @@
+<resources>
+
+    <style name="Theme.CoursesList"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">#62527A</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="android:colorBackground">#FFFBFE</item>
+        <item name="android:textColorPrimary">#1C1B1F</item>
+
+        <item name="colorSurface">#FFFBFE</item>
+        <item name="colorOnSurface">#1C1B1F</item>
+
+        <item name="colorSecondaryContainer">#E5DEEC</item>
+        <item name="colorOnSecondaryContainer">#4C4652</item>
+
+    </style>
+
+</resources>
