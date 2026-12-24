@@ -1,0 +1,17 @@
+<resources>
+
+    <style name="Theme.Lemonade"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">#84F6C2</item>
+        <item name="colorOnPrimary">#211207</item>
+
+        <item name="android:colorBackground">#FFF5EA</item>
+        <item name="android:textColorPrimary">#2A1E15</item>
+
+        <item name="colorSurface">#FFF5EA</item>
+        <item name="colorOnSurface">#2A1E15</item>
+
+    </style>
+
+</resources>
